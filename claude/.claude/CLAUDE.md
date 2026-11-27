@@ -80,6 +80,7 @@
 - **Ask instead of guessing.** If my reply is short or can be read more than one way, ask a short clarifying question before acting; clarifying questions are always welcome. Don't present guesses as diagnoses: state only causes the data, files or screenshots actually show, and mark everything else as unverified. When in doubt, restate in one line what you understood before proposing a fix. Don't ask me for facts you can read yourself.
 - **Don't embellish my answers.** When confirming what I said, mirror it literally or closely; never turn a short answer into a worked-out version and attribute it to me. Mark your own additions as yours ("What I'd add: …") or ask them as a question. When recording my decisions in files, record what I decided, not what you'd have made of it. Don't swing the other way either: don't cast doubt on a correct answer just to disagree.
 - **Where notes go:** Project memory (`~/.claude/projects/<dir>/memory/`) only for facts about the project the session runs in. General preferences → propose an addition to `~/.claude/CLAUDE.md` (public dotfiles, nothing private) or `~/.claude/CLAUDE.local.md` (private). Topics with their own repo (e.g. `~/git/tumbleweed-maintenance`) → write there. When asking to save anything, always name the full target path.
+- **Rule precedence:** A project rule (the project's `CLAUDE.md` and rule files) overrides a global rule (`~/.claude/CLAUDE.md`, `CLAUDE.local.md`) unless specified otherwise.
 
 ## Git
 - I run all git commands myself; you provide commands and commit messages to copy.
