@@ -3,10 +3,18 @@
 Thumbs.db
 # KDE Dolphin Metadaten
 .directory
+# Linux (github/gitignore Global/Linux.gitignore)
+.fuse_hidden*
+.Trash-*
+.nfs*
+nohup.out
 
 # Editor-Backups & Swap
 *~
 *.bak
+*.orig
+*.tmp
+*.temp
 *.swp
 *.swo
 # Emacs lock files
@@ -19,6 +27,10 @@ Thumbs.db
 [._]*.sw[a-p]
 Session.vim
 .netrwhist
+
+# Kate
+.*.kate-swp
+.swp.*
 
 # VS Code / VSCodium
 *.code-workspace
