@@ -6,6 +6,7 @@ claude/.claude/*
 !claude/.claude/study-rules.md
 # CLAUDE.local.md is intentionally excluded — contains personal context
 !claude/.claude/settings.json
+!claude/.claude/statusline.sh
 !claude/.claude/agents/
 !claude/.claude/commands/
 !claude/.claude/rules/
