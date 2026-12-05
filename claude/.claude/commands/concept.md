@@ -1,5 +1,5 @@
 ---
-description: Explain a concept following the CLAUDE.md study workflow
+description: Explain a concept following the study workflow in ~/.claude/study-rules.md
 argument-hint: <concept name>
 ---
 
