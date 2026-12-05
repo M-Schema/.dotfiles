@@ -152,7 +152,7 @@ Once classified, apply only the rules for that session type for the rest of the 
 4. After receiving answers, ask any clarifying questions before starting.
 
 ## Session End
-When the conversation naturally wraps up, ask if I want a recap. If yes, provide:
+When the conversation naturally wraps up, ask if I want a recap. Don't ask while something is still obviously open (e.g. a pending commit, an unanswered question, a step I still have to run). If yes, provide:
 - What topics were covered
 - Key concepts learned
 - What to review or study next
